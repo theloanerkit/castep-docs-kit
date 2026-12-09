@@ -8,6 +8,7 @@ aCLIMAX
 adaptively
 AGR
 AiiDA
+AIMD
 AIRSS
 AlmaBTE
 AM0
