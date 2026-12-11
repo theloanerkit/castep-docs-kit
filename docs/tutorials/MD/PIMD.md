@@ -15,7 +15,7 @@ md_pathint_staging : true
 md_num_iter        : 100
 ```
 
-Once this simulation has run, first check that it has reached approximately the correct pressure and temperature (it doesn't need to be fully equilibrated, just roughly). Then look in the `.castep` file for block about the radius of gyration:
+Once this simulation has run, first check that it has reached approximately the correct pressure and temperature (it doesn't need to be fully equilibrated, just roughly). Then look in the `.castep` file for the block about the radius of gyration:
 <!-- TODO write tutorial/docs on radius of gyration -->
 ```
    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
